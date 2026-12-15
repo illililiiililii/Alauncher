@@ -4,7 +4,7 @@
   <p>Windows용 Minecraft Java Edition 런처입니다. 게임 환경을 만들고, 콘텐츠를 관리하고, 변경하기 전 상태를 백업할 수 있습니다.</p>
   <p><a href="https://github.com/illililiiililii/Alauncher/releases"><img src="https://img.shields.io/badge/Windows%20x64%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-005F10?style=for-the-badge" alt="Windows x64 다운로드" height="32"></a></p>
   <p>한국어 · <a href="README.en.md">English</a></p>
-  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#030-개발-미리보기">0.3.0 미리보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="Alauncher.kro.kr">Alauncher.kro.kr</a></p>
+  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#030-개발-미리보기">0.3.0 미리보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
 ## 다운로드
