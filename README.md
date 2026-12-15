@@ -4,7 +4,7 @@
   <p>Windows용 Minecraft Java Edition 런처입니다. 게임 환경을 만들고, 콘텐츠를 관리하고, 변경하기 전 상태를 백업할 수 있습니다.</p>
   <p><a href="https://github.com/illililiiililii/Alauncher/releases"><img src="https://img.shields.io/badge/Windows%20x64%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-005F10?style=for-the-badge" alt="Windows x64 다운로드" height="32"></a></p>
   <p>한국어 · <a href="README.en.md">English</a></p>
-  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a></p>
+  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#030-개발-미리보기">0.3.0 미리보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a></p>
 </div>
 
 ## 다운로드
@@ -12,8 +12,42 @@
 [릴리스 목록](https://github.com/illililiiililii/Alauncher/releases)에서 버전을 선택하고 **Assets**를 펼치세요.
 
 - **설치형**은 파일 이름이 `-setup.exe`로 끝납니다. **실행형**은 설치 없이 열 수 있는 별도의 `.exe`입니다.
-- 아래 기능은 [0.2.13 개발 미리보기](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13) 기준입니다. 버전별 변경 사항과 확인된 범위는 각 릴리스에 있습니다.
+- [현재 기능](#현재-기능)은 [0.2.13 개발 미리보기](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13) 기준입니다. 버전별 변경 사항과 확인된 범위는 각 릴리스에 있습니다.
 - 런처에서 미리보기를 찾으려면 **설정 → 정보 → 업데이트 확인**에서 **개발 미리보기도 확인**을 선택하세요.
+
+## 0.3.0 개발 미리보기
+
+**0.3.0은 개발 중이며 아직 다운로드할 수 없습니다.** 아래는 공개판 [0.2.13](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13)과 다른 개발 화면입니다.
+
+### 버전마다 다른 풍경
+
+1.14의 노을 지는 마을부터 1.8의 바다 신전까지, 인스턴스를 고르면 목록에서 본 그림이 홈에 크게 펼쳐집니다. 플레이 버튼 옆에서 게임 버전과 로더, 메모리를 확인할 수 있습니다.
+
+<p align="center">
+  <a href="docs/images/0.3.0/home.png"><img src="docs/images/0.3.0/home.png" alt="마을 생존 인스턴스를 선택한 0.3.0 게임 라이브러리. 풍차가 있는 마을과 버전별 목록" width="100%"></a>
+</p>
+
+### 탐험을 이어갈 때
+
+<p align="center">
+  <a href="docs/images/0.3.0/compass.png"><img src="docs/images/0.3.0/compass.png" alt="귀환 나침반이 저장한 풍차까지 북동쪽으로 약 309블록이라고 안내하는 화면" width="49%"></a>
+  <a href="docs/images/0.3.0/atlas.png"><img src="docs/images/0.3.0/atlas.png" alt="월드 저장 지도에서 청크별 저장 기록을 확인하고 중심 좌표를 복사하는 화면" width="49%"></a>
+</p>
+
+- **귀환 나침반**에 현재 좌표를 붙여넣으면 저장한 지점까지의 방향과 수평 거리를 계산합니다. 오버월드와 네더 사이의 좌표도 환산할 수 있습니다. 게임 안에서 위치를 추적하거나 캐릭터를 이동시키지는 않습니다.
+- **월드 저장 지도**에서 512 × 512블록 구역의 저장 기록을 보고 가까운 빈 칸의 중심 좌표를 복사할 수 있습니다. 빈 칸은 저장 기록이 없다는 뜻으로, 처음 방문하는 지역이라는 보장은 없습니다.
+
+### 모드를 바꾸기 전과 후
+
+<p align="center">
+  <a href="docs/images/0.3.0/combinations.png"><img src="docs/images/0.3.0/combinations.png" alt="Sodium, Iris, Lithium의 정식판이 모두 등록된 게임 버전과 로더 목록" width="49%"></a>
+  <a href="docs/images/0.3.0/anchor.png"><img src="docs/images/0.3.0/anchor.png" alt="저장한 기준점과 현재 메모리, Java 선택 방식, 켜진 모드의 차이를 비교한 결과" width="49%"></a>
+</p>
+
+- **공통 버전 찾기**에서 Modrinth 모드 2~8개를 고르면 모두 정식판을 제공하는 게임 버전과 로더를 찾습니다. 모드를 자동으로 설치하지 않으며, 필수 의존성과 모드 간 충돌은 따로 확인해야 합니다.
+- **실행 기준점**은 게임이 잘 실행될 때 저장해 둔 설정과 모드 구성을 현재 상태와 비교합니다. 무엇이 달라졌는지 보여 주며, 자동으로 설정을 바꾸거나 파일을 복원하지 않습니다.
+
+<sub>개발 중인 화면을 예시 계정과 테스트 데이터로 브라우저에서 캡처했습니다. 기능 이름과 화면은 배포 전에 바뀔 수 있습니다. 이미지를 누르면 크게 볼 수 있습니다.</sub>
 
 ## 현재 기능
 
