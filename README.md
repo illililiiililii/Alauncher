@@ -1,23 +1,31 @@
 <div align="center">
   <h1><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:BBF7D0,55:86EFAC,100:5BD68C&amp;height=205&amp;section=header&amp;text=ALauncher&amp;fontColor=0B351A&amp;fontSize=88&amp;fontAlignY=40" alt="ALauncher" width="100%"></h1>
   <p><strong>Minecraft Java Edition을 내 방식으로.</strong></p>
-  <p>Windows용 Minecraft Java Edition 런처입니다. 게임 환경을 만들고, 콘텐츠를 관리하고, 변경하기 전 상태를 백업할 수 있습니다.</p>
-  <p><a href="https://github.com/illililiiililii/Alauncher/releases"><img src="https://img.shields.io/badge/Windows%20x64%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-005F10?style=for-the-badge" alt="Windows x64 다운로드" height="32"></a></p>
+  <p>Windows x64와 Linux x86-64(AppImage)용 Minecraft Java Edition 런처입니다. 게임 환경을 만들고, 콘텐츠를 관리하고, 변경하기 전 상태를 백업할 수 있습니다.</p>
+  <p><a href="https://github.com/illililiiililii/Alauncher/releases"><img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-005F10?style=for-the-badge" alt="Windows 및 Linux 다운로드" height="32"></a></p>
   <p>한국어 · <a href="README.en.md">English</a></p>
-  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#030-개발-미리보기">0.3.0 미리보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
+  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#030-개발-기록">0.3.0 개발 기록</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## 다운로드
+## 다운로드 · 0.3.2
 
-[릴리스 목록](https://github.com/illililiiililii/Alauncher/releases)에서 버전을 선택하고 **Assets**를 펼치세요.
+- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALuncher-0.3.2-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALuncher-0.3.2-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALauncher-0.3.2-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
 
-- **설치형**은 파일 이름이 `-setup.exe`로 끝납니다. **실행형**은 설치 없이 열 수 있는 별도의 `.exe`입니다.
-- [현재 기능](#현재-기능)은 [0.2.13 개발 미리보기](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13) 기준입니다. 버전별 변경 사항과 확인된 범위는 각 릴리스에 있습니다.
-- 런처에서 미리보기를 찾으려면 **설정 → 정보 → 업데이트 확인**에서 **개발 미리보기도 확인**을 선택하세요.
+[0.3.2 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) · [최신 정식 버전](https://github.com/illililiiililii/Alauncher/releases/latest) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
 
-## 0.3.0 개발 미리보기
+### 0.3.2에서 달라진 점
 
-**0.3.0은 개발 중이며 아직 다운로드할 수 없습니다.** 아래는 공개판 [0.2.13](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13)과 다른 개발 화면입니다.
+- 친구 화면에서 가상 사용자로 기능을 체험하던 데모를 뺐습니다.
+- 인스턴스 설정 탭을 바꾸거나 A파티의 선택·확인 단계를 오가도 창 크기가 그대로입니다. ‘모드 행방’도 검색 상태에 따라 크기가 바뀌지 않습니다.
+- 메뉴 접기 단축키만 뺐습니다. 메뉴의 접기·펼치기 버튼과 `Ctrl+K` 빠른 작업은 그대로입니다.
+- **0.3.1 사용자를 위한 업데이트 호환:** 0.3.2 릴리스에는 0.3.1이 읽는 Windows·Linux 서명 업데이트 파일도 함께 있습니다.
+
+<a id="030-개발-미리보기"></a>
+
+## 0.3.0 개발 기록
+
+아래는 0.3.0 개발 당시의 화면입니다. [0.2.13 개발 미리보기](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13)는 이전 버전 기록이며, 아래 화면은 현재 릴리스와 다를 수 있습니다.
 
 ### 버전마다 다른 풍경
 
@@ -47,9 +55,11 @@
 - **공통 버전 찾기**에서 Modrinth 모드 2~8개를 고르면 모두 정식판을 제공하는 게임 버전과 로더를 찾습니다. 모드를 자동으로 설치하지 않으며, 필수 의존성과 모드 간 충돌은 따로 확인해야 합니다.
 - **실행 기준점**은 게임이 잘 실행될 때 저장해 둔 설정과 모드 구성을 현재 상태와 비교합니다. 무엇이 달라졌는지 보여 주며, 자동으로 설정을 바꾸거나 파일을 복원하지 않습니다.
 
-<sub>개발 중인 화면을 예시 계정과 테스트 데이터로 브라우저에서 캡처했습니다. 기능 이름과 화면은 배포 전에 바뀔 수 있습니다. 이미지를 누르면 크게 볼 수 있습니다.</sub>
+<sub>개발 중인 화면을 예시 계정과 테스트 데이터로 브라우저에서 캡처했습니다. 기능 이름과 화면은 이후 달라졌을 수 있습니다. 이미지를 누르면 크게 볼 수 있습니다.</sub>
 
 ## 현재 기능
+
+플랫폼, Minecraft 버전, 로더에 따라 일부 기능과 필요한 구성 요소가 달라질 수 있습니다.
 
 ### 인스턴스와 게임 실행
 
@@ -61,7 +71,7 @@
 
 ### 계정과 스킨
 
-- Microsoft 계정으로 로그인하고 런처의 기본 계정을 전환할 수 있습니다. Minecraft 소유권과 Java 프로필 확인을 거치며, 로그인 자격 증명은 Windows 자격 증명 저장소로 보호합니다. 로컬 테스트용 오프라인 프로필도 제공합니다.
+- Microsoft 계정으로 로그인하고 런처의 기본 계정을 전환할 수 있습니다. Minecraft 소유권과 Java 프로필 확인을 거치며, 로그인 자격 증명은 운영체제의 보안 저장소로 보호합니다(예: Windows 자격 증명 저장소). 로컬 테스트용 오프라인 프로필도 제공합니다.
 - PNG 스킨을 클래식(Steve)·슬림(Alex) 모델로 3D 미리보기 할 수 있습니다. 회전·확대, 전신·얼굴 보기, 애니메이션, 망토·배경 설정과 미리보기 PNG 저장을 지원합니다. 로그인한 계정에 스킨을 적용할 때는 대상과 변경 내용을 확인합니다.
 
 ### 콘텐츠 탐색과 설치
@@ -103,14 +113,14 @@
 
 ### 친구 직접 연결과 서버
 
-- 친구 코드로 요청을 보내고 수락·거절할 수 있습니다. 친구를 삭제하거나 차단할 수도 있습니다. 온라인·게임 상태와 버전을 친구별로 공개할 수 있습니다.
+- 직접 친구 초대로 임시 친구를 맺고, 두 런처가 서로 연결되어 있을 때 채팅할 수 있습니다. 친구를 삭제하거나 차단할 수도 있습니다. 인증 서버를 통한 온라인 친구·메신저는 이 릴리스에서 제공하지 않습니다.
 - 실험 기능으로 Minecraft에서 LAN에 공개한 싱글플레이 월드에 친구를 초대할 수 있습니다. 서로 직접 연결이 가능한 네트워크와 같은 Minecraft·로더 버전이 필요하며, 실제 접속은 게임의 **직접 연결**에서 합니다.
 - 로컬 전용 서버는 Vanilla, Paper, Purpur, Fabric, Forge, NeoForge 또는 지원되는 사용자 JAR로 구성할 수 있습니다. 콘솔, 저장 후 종료·재시작, 플레이어·운영진·허용/차단 목록, 접속 진단, 백업을 관리할 수 있습니다. 서버 시작에는 Minecraft EULA 동의가 필요합니다.
 
 ### 런처 업데이트
 
-- 정식 버전을 수동 또는 선택형 자동 확인으로 확인할 수 있습니다. 수동 확인에는 개발 미리보기도 포함할 수 있습니다.
-- 적용 전에 버전과 변경 내용을 검토하고, 동의 후 서명된 업데이트 안내와 파일 무결성을 확인합니다. 지원되는 적용 방식은 시작 확인에 실패하면 이전 런처로 복구할 수 있습니다.
+- **설정 → 정보 → 업데이트 확인**에서 직접 확인하거나, 자동 확인을 켤 수 있습니다. 수동 확인에는 **개발 미리보기도 확인**을 선택할 수 있습니다.
+- 업데이트 확인과 적용은 별개입니다. 지원되는 패키지는 사용자가 적용을 승인하면 서명과 파일 무결성을 검사합니다. 이전 서명 키를 사용하는 설치본은 위 링크에서 수동으로 받으세요.
 
 ## 라이선스와 문의
 

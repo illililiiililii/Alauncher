@@ -1,21 +1,31 @@
 <div align="center">
   <h1><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:BBF7D0,55:86EFAC,100:5BD68C&amp;height=205&amp;section=header&amp;text=ALauncher&amp;fontColor=0B351A&amp;fontSize=88&amp;fontAlignY=40" alt="ALauncher" width="100%"></h1>
   <p><strong>Minecraft: Java Edition, your way.</strong></p>
-  <p>A Windows launcher for creating game setups, managing content, and backing up your changes.</p>
-  <p><a href="https://github.com/illililiiililii/Alauncher/releases"><img src="https://img.shields.io/badge/Download%20for%20Windows%20x64-005F10?style=for-the-badge" alt="Download for Windows x64" height="32"></a></p>
+  <p>A Minecraft: Java Edition launcher for Windows x64 and Linux x86-64 (AppImage). Create game setups, manage content, and back up your changes.</p>
+  <p><a href="https://github.com/illililiiililii/Alauncher/releases"><img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20downloads-005F10?style=for-the-badge" alt="Windows and Linux downloads" height="32"></a></p>
   <p><a href="README.md">한국어</a> · English</p>
-  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">Latest stable release</a> · <a href="#current-features">Current features</a> · <a href="LICENSE.md">License</a></p>
+  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">Latest stable release</a> · <a href="#current-features">Current features</a> · <a href="LICENSE.md">License</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## Download
+## Downloads · 0.3.2
 
-Choose a version on the [Releases page](https://github.com/illililiiililii/Alauncher/releases) and expand **Assets**.
+- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALuncher-0.3.2-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALuncher-0.3.2-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALauncher-0.3.2-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
 
-- The **installer** ends in `-setup.exe`. The **standalone build** is a separate `.exe` you can run without installing.
-- The features below cover the [0.2.13 development preview](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13). Each release lists its changes and what has been verified.
-- To find previews in the launcher, open **Settings → About → Check for updates** and include development previews. In the Korean interface, the option is **개발 미리보기도 확인**.
+[0.3.2 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) · [Latest stable release](https://github.com/illililiiililii/Alauncher/releases/latest) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
+
+### What changed in 0.3.2
+
+- Removed the friend demo with simulated users.
+- Instance Settings keeps the same size when you switch tabs, and the party invite dialog keeps its size from selection to confirmation. The Mod Where dialog also stays the same size as search results change.
+- Removed only the menu-collapse shortcut. The expand/collapse button and `Ctrl+K` quick actions remain.
+- **Update compatibility for 0.3.1:** The 0.3.2 release also includes the signed Windows and Linux update files that 0.3.1 reads.
+
+The [0.2.13 development preview](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13) is an older release, not the current download.
 
 ## Current features
+
+Some features and requirements vary by platform, Minecraft version, and loader.
 
 ### Instances and launching
 
@@ -27,7 +37,7 @@ Choose a version on the [Releases page](https://github.com/illililiiililii/Alaun
 
 ### Accounts and skins
 
-- Sign in with Microsoft and switch the default account used by the launcher. The app checks Minecraft ownership and the Java profile and protects sign-in credentials with Windows Credential Manager. Offline profiles are available for local testing.
+- Sign in with Microsoft and switch the default account used by the launcher. The app checks Minecraft ownership and the Java profile and protects sign-in credentials with the operating system’s credential store (such as Windows Credential Manager). Offline profiles are available for local testing.
 - Preview PNG skins on classic (Steve) and slim (Alex) 3D models. Rotate or zoom in, switch between full-body and face views, try animations, adjust capes and backgrounds, and save the preview as a PNG. Review the target account and changes before applying a skin.
 
 ### Content discovery and installation
@@ -69,14 +79,14 @@ Choose a version on the [Releases page](https://github.com/illililiiililii/Alaun
 
 ### Direct friends and servers
 
-- Send, accept, or decline friend requests using friend codes. You can also remove or block friends. Choose per friend whether to share online status, game activity, and the game version.
+- Use a direct invite to add a temporary friend and chat while both launchers are directly connected. You can also remove or block friends. Account-based online friends and messaging are not available in this release.
 - In the experimental LAN invitation feature, invite a friend to a single-player world you have opened to LAN. Both players need a directly reachable network connection and matching Minecraft and loader versions. Join through **Direct Connection** in Minecraft.
 - Set up dedicated servers on your PC using Vanilla, Paper, Purpur, Fabric, Forge, NeoForge, or a supported custom JAR. Manage the console, save and stop or restart, view and manage players and operator, allow, and ban lists, diagnose local connectivity, and back up server data. Minecraft EULA acceptance is required to start a server.
 
 ### Launcher updates
 
-- Check for stable versions manually or opt into automatic checks. Manual checks can also include development previews.
-- Review the version and changes before approving the update. The launcher verifies signed update metadata and file integrity. Supported updates can roll back to the previous launcher if the new version fails to start.
+- Check manually under **Settings → About → Check for updates** or turn on automatic checks. Manual checks can also include development previews.
+- Checking for updates does not apply them. Updating a supported package requires your approval; the launcher then verifies the signature and file integrity. If your installed build uses the previous signing key, download the new build manually using the links above.
 
 ## License and contact
 
