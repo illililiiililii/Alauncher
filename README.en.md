@@ -4,7 +4,7 @@
   <p>A Minecraft: Java Edition launcher for Windows x64 and Linux x86-64 (AppImage). Create game setups, manage content, and back up your changes.</p>
   <p><a href="https://github.com/illililiiililii/Alauncher/releases"><img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20downloads-005F10?style=for-the-badge" alt="Windows and Linux downloads" height="32"></a></p>
   <p><a href="README.md">한국어</a> · English</p>
-  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">Latest stable release</a> · <a href="#current-features">Current features</a> · <a href="LICENSE.md">License</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
+  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">Latest stable release</a> · <a href="#screenshots">Screenshots</a> · <a href="#current-features">Current features</a> · <a href="LICENSE.md">License</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
 ## Downloads · 0.3.2
@@ -21,7 +21,35 @@
 - Removed only the menu-collapse shortcut. The expand/collapse button and `Ctrl+K` quick actions remain.
 - **Update compatibility for 0.3.1:** The 0.3.2 release also includes the signed Windows and Linux update files that 0.3.1 reads.
 
-The [0.2.13 development preview](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13) is an older release, not the current download.
+## Screenshots
+
+[Switch tabs in the web preview](https://alauncher.kro.kr/#preview) · [View all screenshots](https://alauncher.kro.kr/#screenshots)
+
+These screenshots show the Korean interface of 0.3.2 with sample data. Select an instance on Home to see the game version, mod loader, memory allocation, and a note about where you left off.
+
+<p align="center">
+  <a href="docs/images/0.3.2/home.webp"><img src="docs/images/0.3.2/home.webp" alt="Game library with a windmill landscape, a building reminder, and play history" width="100%"></a>
+</p>
+
+### Instances and direct chat
+
+Manage each game setup separately. Once connected directly to a friend, press `Alt+M` to open a small chat window. The conversation shown here is an example.
+
+<p align="center">
+  <a href="docs/images/0.3.2/instances.webp"><img src="docs/images/0.3.2/instances.webp" alt="Five instances with different versions, loaders, and favorites" width="49%"></a>
+  <a href="docs/images/0.3.2/chat.webp"><img src="docs/images/0.3.2/chat.webp" alt="A sample conversation about building a bridge in the lower-right corner of Home" width="49%"></a>
+</p>
+
+### Find a mod and transfer key bindings
+
+Search across instances to see where a mod is installed and whether it’s enabled. Compare the default controls shared by two instances and transfer only the bindings you choose.
+
+<p align="center">
+  <a href="docs/images/0.3.2/mod-search.webp"><img src="docs/images/0.3.2/mod-search.webp" alt="Sodium search results showing versions and enabled status across two instances" width="49%"></a>
+  <a href="docs/images/0.3.2/keys.webp"><img src="docs/images/0.3.2/keys.webp" alt="Comparing sprint and inventory keys with only sprint selected for transfer" width="49%"></a>
+</p>
+
+[Earlier screenshots](docs/images/0.3.0) · [Archived development preview](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13)
 
 ## Current features
 

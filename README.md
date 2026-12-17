@@ -4,7 +4,7 @@
   <p>Windows x64와 Linux x86-64(AppImage)용 Minecraft Java Edition 런처입니다. 게임 환경을 만들고, 콘텐츠를 관리하고, 변경하기 전 상태를 백업할 수 있습니다.</p>
   <p><a href="https://github.com/illililiiililii/Alauncher/releases"><img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-005F10?style=for-the-badge" alt="Windows 및 Linux 다운로드" height="32"></a></p>
   <p>한국어 · <a href="README.en.md">English</a></p>
-  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#030-개발-기록">0.3.0 개발 기록</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
+  <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#화면-둘러보기">화면 둘러보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
 ## 다운로드 · 0.3.2
@@ -21,41 +21,45 @@
 - 메뉴 접기 단축키만 뺐습니다. 메뉴의 접기·펼치기 버튼과 `Ctrl+K` 빠른 작업은 그대로입니다.
 - **0.3.1 사용자를 위한 업데이트 호환:** 0.3.2 릴리스에는 0.3.1이 읽는 Windows·Linux 서명 업데이트 파일도 함께 있습니다.
 
-<a id="030-개발-미리보기"></a>
+## 화면 둘러보기
 
-## 0.3.0 개발 기록
+[웹에서 탭 바꿔 보기](https://alauncher.kro.kr/#preview) · [스크린샷 전체 보기](https://alauncher.kro.kr/#screenshots)
 
-아래는 0.3.0 개발 당시의 화면입니다. [0.2.13 개발 미리보기](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13)는 이전 버전 기록이며, 아래 화면은 현재 릴리스와 다를 수 있습니다.
-
-### 버전마다 다른 풍경
-
-1.14의 노을 지는 마을부터 1.8의 바다 신전까지, 인스턴스를 고르면 목록에서 본 그림이 홈에 크게 펼쳐집니다. 플레이 버튼 옆에서 게임 버전과 로더, 메모리를 확인할 수 있습니다.
+0.3.2 화면을 예시 데이터로 캡처했습니다. 홈에서 인스턴스를 고르면 게임 버전과 로더, 메모리, 다음에 할 일을 한눈에 볼 수 있습니다.
 
 <p align="center">
-  <a href="docs/images/0.3.0/home.png"><img src="docs/images/0.3.0/home.png" alt="마을 생존 인스턴스를 선택한 0.3.0 게임 라이브러리. 풍차가 있는 마을과 버전별 목록" width="100%"></a>
+  <a href="docs/images/0.3.2/home.webp"><img src="docs/images/0.3.2/home.webp" alt="노을 마을의 풍차 그림과 다음 할 일, 플레이 기록이 보이는 게임 라이브러리" width="100%"></a>
 </p>
 
-### 탐험을 이어갈 때
+### 인스턴스와 친구 채팅
+
+인스턴스별로 게임 환경을 관리하고, 친구와 직접 연결한 뒤에는 `Alt+M`으로 작은 채팅창을 열 수 있습니다. 아래 대화는 예시입니다.
 
 <p align="center">
-  <a href="docs/images/0.3.0/compass.png"><img src="docs/images/0.3.0/compass.png" alt="귀환 나침반이 저장한 풍차까지 북동쪽으로 약 309블록이라고 안내하는 화면" width="49%"></a>
-  <a href="docs/images/0.3.0/atlas.png"><img src="docs/images/0.3.0/atlas.png" alt="월드 저장 지도에서 청크별 저장 기록을 확인하고 중심 좌표를 복사하는 화면" width="49%"></a>
+  <a href="docs/images/0.3.2/instances.webp"><img src="docs/images/0.3.2/instances.webp" alt="버전과 로더가 다른 인스턴스 다섯 개와 즐겨찾기 표시" width="49%"></a>
+  <a href="docs/images/0.3.2/chat.webp"><img src="docs/images/0.3.2/chat.webp" alt="홈 오른쪽 아래에 열린 친구 채팅과 다리 건축에 관한 예시 대화" width="49%"></a>
 </p>
+
+### 모드 행방과 키 이사
+
+**모드 행방**으로 어떤 인스턴스에 모드가 설치돼 있는지 찾고, **키 이사**로 두 인스턴스의 기본 조작키를 비교해 필요한 키만 옮길 수 있습니다.
+
+<p align="center">
+  <a href="docs/images/0.3.2/mod-search.webp"><img src="docs/images/0.3.2/mod-search.webp" alt="모드 행방에서 Sodium을 검색해 두 인스턴스의 버전과 활성 상태를 비교하는 화면" width="49%"></a>
+  <a href="docs/images/0.3.2/keys.webp"><img src="docs/images/0.3.2/keys.webp" alt="키 이사에서 달리기와 보관함 키를 비교하고 달리기만 선택한 화면" width="49%"></a>
+</p>
+
+<details>
+<summary>이전 화면과 기능 설명</summary>
+
+[이전 스크린샷](docs/images/0.3.0) · [개발 미리보기 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.2.13)
 
 - **귀환 나침반**에 현재 좌표를 붙여넣으면 저장한 지점까지의 방향과 수평 거리를 계산합니다. 오버월드와 네더 사이의 좌표도 환산할 수 있습니다. 게임 안에서 위치를 추적하거나 캐릭터를 이동시키지는 않습니다.
 - **월드 저장 지도**에서 512 × 512블록 구역의 저장 기록을 보고 가까운 빈 칸의 중심 좌표를 복사할 수 있습니다. 빈 칸은 저장 기록이 없다는 뜻으로, 처음 방문하는 지역이라는 보장은 없습니다.
-
-### 모드를 바꾸기 전과 후
-
-<p align="center">
-  <a href="docs/images/0.3.0/combinations.png"><img src="docs/images/0.3.0/combinations.png" alt="Sodium, Iris, Lithium의 정식판이 모두 등록된 게임 버전과 로더 목록" width="49%"></a>
-  <a href="docs/images/0.3.0/anchor.png"><img src="docs/images/0.3.0/anchor.png" alt="저장한 기준점과 현재 메모리, Java 선택 방식, 켜진 모드의 차이를 비교한 결과" width="49%"></a>
-</p>
-
 - **공통 버전 찾기**에서 Modrinth 모드 2~8개를 고르면 모두 정식판을 제공하는 게임 버전과 로더를 찾습니다. 모드를 자동으로 설치하지 않으며, 필수 의존성과 모드 간 충돌은 따로 확인해야 합니다.
 - **실행 기준점**은 게임이 잘 실행될 때 저장해 둔 설정과 모드 구성을 현재 상태와 비교합니다. 무엇이 달라졌는지 보여 주며, 자동으로 설정을 바꾸거나 파일을 복원하지 않습니다.
 
-<sub>개발 중인 화면을 예시 계정과 테스트 데이터로 브라우저에서 캡처했습니다. 기능 이름과 화면은 이후 달라졌을 수 있습니다. 이미지를 누르면 크게 볼 수 있습니다.</sub>
+</details>
 
 ## 현재 기능
 
