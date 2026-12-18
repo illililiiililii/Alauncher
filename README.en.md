@@ -7,19 +7,21 @@
   <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">Latest stable release</a> · <a href="#screenshots">Screenshots</a> · <a href="#current-features">Current features</a> · <a href="LICENSE.md">License</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## Downloads · 0.3.2
+## Downloads · 0.3.3
 
-- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALuncher-0.3.2-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALuncher-0.3.2-windows-x64.exe)
-- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALauncher-0.3.2-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
+- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALuncher-0.3.3-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALuncher-0.3.3-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALauncher-0.3.3-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
 
-[0.3.2 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) · [Latest stable release](https://github.com/illililiiililii/Alauncher/releases/latest) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
+[0.3.3 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.3) · [Download SHA-256 checksums](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/SHA256SUMS.txt) · [Latest stable release](https://github.com/illililiiililii/Alauncher/releases/latest) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
 
-### What changed in 0.3.2
+If you use 0.3.2, check for updates in the launcher. **If you use 0.3.1, download the new version manually from the links above.** The [0.3.2 compatibility bridge](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) remains available.
 
-- Removed the friend demo with simulated users.
-- Instance Settings keeps the same size when you switch tabs, and the party invite dialog keeps its size from selection to confirmation. The Mod Where dialog also stays the same size as search results change.
-- Removed only the menu-collapse shortcut. The expand/collapse button and `Ctrl+K` quick actions remain.
-- **Update compatibility for 0.3.1:** The 0.3.2 release also includes the signed Windows and Linux update files that 0.3.1 reads.
+### What's new in 0.3.3
+
+- **Local AI in the messenger:** Install a model on a supported Windows x64 setup to start a separate local AI conversation. Friend chats and account data are not sent to the model.
+- **Save settings while playing:** Launch settings such as RAM take effect the next time you start the game. Some approved mod changes in isolated instances can be queued until the game exits.
+- **Resource packs and project descriptions:** Find Modrinth releases for the selected Minecraft version and read basic HTML lists and Markdown in mod, pack, and shader descriptions.
+- **Layout and seasonal icons:** Home widget editing is improved, and details scroll within their dialogs. The running window and supported Windows tray now use the seasonal icon. Desktop and pinned shortcuts keep the base icon.
 
 ## Screenshots
 
@@ -114,7 +116,7 @@ Some features and requirements vary by platform, Minecraft version, and loader.
 ### Launcher updates
 
 - Check manually under **Settings → About → Check for updates** or turn on automatic checks. Manual checks can also include development previews.
-- Checking for updates does not apply them. Updating a supported package requires your approval; the launcher then verifies the signature and file integrity. If your installed build uses the previous signing key, download the new build manually using the links above.
+- Checking for updates does not apply them. Updating a supported package requires your approval; the launcher then verifies the signature and file integrity. If you use 0.3.1 or a build pinned to the previous signing key, download the new version manually using the links above.
 
 ## License and contact
 

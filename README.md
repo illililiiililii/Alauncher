@@ -7,19 +7,21 @@
   <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#화면-둘러보기">화면 둘러보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## 다운로드 · 0.3.2
+## 다운로드 · 0.3.3
 
-- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALuncher-0.3.2-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALuncher-0.3.2-windows-x64.exe)
-- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.2/ALauncher-0.3.2-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
+- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALuncher-0.3.3-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALuncher-0.3.3-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALauncher-0.3.3-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
 
-[0.3.2 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) · [최신 정식 버전](https://github.com/illililiiililii/Alauncher/releases/latest) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
+[0.3.3 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.3) · [다운로드 SHA-256](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/SHA256SUMS.txt) · [최신 정식 버전](https://github.com/illililiiililii/Alauncher/releases/latest) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
 
-### 0.3.2에서 달라진 점
+0.3.2 사용자는 앱에서 업데이트를 확인할 수 있습니다. **0.3.1 사용자는 위 링크에서 한 번 직접 받아 교체해 주세요.** [0.3.2 호환 전환판](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2)은 그대로 남아 있습니다.
 
-- 친구 화면에서 가상 사용자로 기능을 체험하던 데모를 뺐습니다.
-- 인스턴스 설정 탭을 바꾸거나 A파티의 선택·확인 단계를 오가도 창 크기가 그대로입니다. ‘모드 행방’도 검색 상태에 따라 크기가 바뀌지 않습니다.
-- 메뉴 접기 단축키만 뺐습니다. 메뉴의 접기·펼치기 버튼과 `Ctrl+K` 빠른 작업은 그대로입니다.
-- **0.3.1 사용자를 위한 업데이트 호환:** 0.3.2 릴리스에는 0.3.1이 읽는 Windows·Linux 서명 업데이트 파일도 함께 있습니다.
+### 0.3.3에서 달라진 점
+
+- **메신저의 에이:** 지원되는 Windows x64에서 모델을 설치하면 메신저 안에서 로컬 AI와 따로 대화할 수 있습니다. 친구 대화와 계정 정보는 모델에 전달되지 않습니다.
+- **플레이 중 설정 저장:** RAM 같은 실행 설정을 저장하면 다음 실행부터 적용됩니다. 분리된 환경의 일부 모드 변경은 확인한 뒤 게임 종료 후에 적용하도록 예약할 수 있습니다.
+- **리소스팩과 제작자 설명:** 선택한 Minecraft 버전과 맞는 공식 Modrinth 배포본을 찾고, 모드·팩·셰이더 설명의 기본 HTML 목록과 마크다운을 읽기 쉽게 표시합니다.
+- **화면과 시즌 아이콘:** 홈 위젯 편집을 고치고, 상세 창은 안에서 스크롤합니다. 시즌 로고는 실행 중인 창과 지원되는 Windows 트레이에도 적용됩니다. 바탕화면·고정 바로가기 아이콘은 기본 로고를 유지합니다.
 
 ## 화면 둘러보기
 
@@ -124,7 +126,7 @@
 ### 런처 업데이트
 
 - **설정 → 정보 → 업데이트 확인**에서 직접 확인하거나, 자동 확인을 켤 수 있습니다. 수동 확인에는 **개발 미리보기도 확인**을 선택할 수 있습니다.
-- 업데이트 확인과 적용은 별개입니다. 지원되는 패키지는 사용자가 적용을 승인하면 서명과 파일 무결성을 검사합니다. 이전 서명 키를 사용하는 설치본은 위 링크에서 수동으로 받으세요.
+- 업데이트 확인과 적용은 별개입니다. 지원되는 패키지는 사용자가 적용을 승인하면 서명과 파일 무결성을 검사합니다. 0.3.1이나 이전 서명 키를 사용하는 설치본은 위 링크에서 수동으로 받으세요.
 
 ## 라이선스와 문의
 
