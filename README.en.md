@@ -7,21 +7,35 @@
   <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">Latest stable release</a> · <a href="#screenshots">Screenshots</a> · <a href="#current-features">Current features</a> · <a href="LICENSE.md">License</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## Downloads · 0.3.3
+## Downloads · 0.3.4
 
-- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALuncher-0.3.3-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALuncher-0.3.3-windows-x64.exe)
-- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALauncher-0.3.3-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
+- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALuncher-0.3.4-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALuncher-0.3.4-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALauncher-0.3.4-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
 
-[0.3.3 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.3) · [Download SHA-256 checksums](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/SHA256SUMS.txt) · [Latest stable release](https://github.com/illililiiililii/Alauncher/releases/latest) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
+[0.3.4 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.4) · [Download SHA-256 checksums](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/SHA256SUMS.txt) · [Signed update metadata](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/update.json) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
 
-If you use 0.3.2, check for updates in the launcher. **If you use 0.3.1, download the new version manually from the links above.** The [0.3.2 compatibility bridge](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) remains available.
+If you use 0.3.2 or 0.3.3, see **Settings → About → Check for updates**. **If you use 0.3.1, download the new version manually from the links above.** The [0.3.2 compatibility bridge](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) remains available.
 
-### What's new in 0.3.3
+### What's new in 0.3.4
+
+- **PC transfer file:** Save selected independent instances and supported worlds, mods, resource packs, and basic settings in a local `.almove` file. Restore them as separate instances on a new PC. Accounts and tokens are not included.
+- **Storage relocation and Prism import:** Copy and verify supported independent instances on another internal drive before registering the new path. Originals are not deleted automatically. Import standard Vanilla or Fabric Prism instances.
+- **Instance groups and screenshots:** Put an instance in more than one group. Browse PNGs from your registered instances in one newest-first Screenshots tab.
+- **Mod review and recovery:** Check supported Modrinth releases before changing Minecraft versions and review recorded mod changes and launches. Undo one supported recent update with its saved previous file or try narrowing down Fabric conflicts in a separate instance without copying the original world.
+- **Packs, shaders, and downloads:** Before downloading from Modrinth, compare the same filename and its `.disabled` form in the selected instance using the file size and SHA-512. Identical files are not downloaded again, and disabled files stay disabled. Failed or interrupted download records can open the relevant management screen.
+- **Christmas decorations:** Snow falls across launcher tabs and settles on buttons, and holly decorates both corners of the front popup. Your theme stays the same. You can change the snow amount or turn off seasonal decorations.
+
+<details>
+<summary>Previous 0.3.3 changes</summary>
 
 - **Local AI in the messenger:** Install a model on a supported Windows x64 setup to start a separate local AI conversation. Friend chats and account data are not sent to the model.
 - **Save settings while playing:** Launch settings such as RAM take effect the next time you start the game. Some approved mod changes in isolated instances can be queued until the game exits.
 - **Resource packs and project descriptions:** Find Modrinth releases for the selected Minecraft version and read basic HTML lists and Markdown in mod, pack, and shader descriptions.
 - **Layout and seasonal icons:** Home widget editing is improved, and details scroll within their dialogs. The running window and supported Windows tray now use the seasonal icon. Desktop and pinned shortcuts keep the base icon.
+
+[0.3.3 release](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.3)
+
+</details>
 
 ## Screenshots
 
@@ -59,7 +73,7 @@ Some features and requirements vary by platform, Minecraft version, and loader.
 
 ### Instances and launching
 
-- Create, duplicate, delete, and favorite instances for different Minecraft versions and mod loaders. Search your instances or show only favorites.
+- Create, duplicate, delete, and favorite instances for different Minecraft versions and mod loaders. Search your instances, show only favorites, or organize instances into more than one group.
 - Choose Vanilla, Fabric, Forge, NeoForge, or OptiFine. Availability depends on the version and loader combination. You can also import supported custom version JSON files and find or install a compatible Java runtime.
 - Use a separate game folder, explicitly opt into the official Minecraft folder, or share selected folders with another instance. You can also copy an existing official launcher installation and the worlds, settings, and content you choose into a separate instance.
 - Set Java, RAM, JVM arguments, resolution, and fullscreen per instance. Create, edit, duplicate, delete, or export launch presets as shareable JSON. Use a preset once or make it the default. Choose what the launcher window does when the game starts.
@@ -87,7 +101,7 @@ Some features and requirements vary by platform, Minecraft version, and loader.
 ### Worlds, screenshots, and playtime
 
 - View world names, icons, versions, game modes, last played dates, and sizes by instance, and open their folders. The World Center is read-only.
-- Search screenshots by instance, sort them by date, preview PNGs, or export a copy.
+- Browse PNGs from multiple instances in one newest-first tab, or view screenshots for an individual instance. Open screenshots or save a copy without changing the originals.
 - Review total and per-instance playtime and recent launches on this PC. Playtime measures how long the game process was running.
 
 ### Backups, storage, and downloads

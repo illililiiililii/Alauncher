@@ -7,21 +7,35 @@
   <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#화면-둘러보기">화면 둘러보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## 다운로드 · 0.3.3
+## 다운로드 · 0.3.4
 
-- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALuncher-0.3.3-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALuncher-0.3.3-windows-x64.exe)
-- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/ALauncher-0.3.3-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
+- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALuncher-0.3.4-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALuncher-0.3.4-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALauncher-0.3.4-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
 
-[0.3.3 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.3) · [다운로드 SHA-256](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.3/SHA256SUMS.txt) · [최신 정식 버전](https://github.com/illililiiililii/Alauncher/releases/latest) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
+[0.3.4 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.4) · [다운로드 SHA-256](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/SHA256SUMS.txt) · [서명된 업데이트 정보](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/update.json) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
 
-0.3.2 사용자는 앱에서 업데이트를 확인할 수 있습니다. **0.3.1 사용자는 위 링크에서 한 번 직접 받아 교체해 주세요.** [0.3.2 호환 전환판](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2)은 그대로 남아 있습니다.
+0.3.2 또는 0.3.3을 사용한다면 **설정 → 정보 → 업데이트 확인**에서 새 버전을 확인할 수 있습니다. **0.3.1 사용자는 위 링크에서 한 번 직접 받아 교체해 주세요.** [0.3.2 호환 전환판](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2)은 그대로 남아 있습니다.
 
-### 0.3.3에서 달라진 점
+### 0.3.4에서 달라진 점
+
+- **PC 이사 파일:** 선택한 독립 인스턴스와 지원되는 월드·모드·리소스팩·기본 설정을 `.almove`로 옮겨 새 PC에서 별도 인스턴스로 복원합니다. 계정과 토큰은 들어가지 않습니다.
+- **저장 위치 이동과 Prism 가져오기:** 지원되는 독립 인스턴스를 다른 내장 디스크에 복사·검증해 새 경로로 등록합니다. 원본은 자동 삭제하지 않습니다. 표준 Vanilla·Fabric Prism 인스턴스도 가져올 수 있습니다.
+- **인스턴스 묶음과 스크린샷:** 인스턴스를 여러 묶음으로 분류하고, 스크린샷 탭에서 등록된 인스턴스의 PNG를 최신순으로 한 번에 볼 수 있습니다.
+- **모드 점검과 복구:** Minecraft 버전을 바꾸기 전에 지원되는 Modrinth 모드 배포본을 점검하고, 모드 변경과 실행 기록을 함께 볼 수 있습니다. 보호된 이전 파일이 있는 최근 모드 업데이트 한 건의 되돌리기와 원본 월드를 넣지 않는 Fabric 시험도 지원합니다.
+- **리소스팩·셰이더와 다운로드:** Modrinth 다운로드 전 선택한 인스턴스의 같은 파일명과 `.disabled` 파일을 크기·SHA-512로 대조합니다. 동일 파일은 다시 받지 않으며 꺼진 파일은 그대로 둡니다. 실패·중단 기록에서 해당 관리 화면으로 이동할 수 있습니다.
+- **크리스마스 장식:** 탭과 버튼에 눈을, 맨 앞 팝업의 두 모서리에 홀리 장식을 더했습니다. 기존 테마는 유지하고, 설정에서 시즌 장식과 눈 양을 바꿀 수 있습니다.
+
+<details>
+<summary>이전 0.3.3 변경점</summary>
 
 - **메신저의 에이:** 지원되는 Windows x64에서 모델을 설치하면 메신저 안에서 로컬 AI와 따로 대화할 수 있습니다. 친구 대화와 계정 정보는 모델에 전달되지 않습니다.
 - **플레이 중 설정 저장:** RAM 같은 실행 설정을 저장하면 다음 실행부터 적용됩니다. 분리된 환경의 일부 모드 변경은 확인한 뒤 게임 종료 후에 적용하도록 예약할 수 있습니다.
 - **리소스팩과 제작자 설명:** 선택한 Minecraft 버전과 맞는 공식 Modrinth 배포본을 찾고, 모드·팩·셰이더 설명의 기본 HTML 목록과 마크다운을 읽기 쉽게 표시합니다.
 - **화면과 시즌 아이콘:** 홈 위젯 편집을 고치고, 상세 창은 안에서 스크롤합니다. 시즌 로고는 실행 중인 창과 지원되는 Windows 트레이에도 적용됩니다. 바탕화면·고정 바로가기 아이콘은 기본 로고를 유지합니다.
+
+[0.3.3 릴리스](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.3)
+
+</details>
 
 ## 화면 둘러보기
 
@@ -69,7 +83,7 @@
 
 ### 인스턴스와 게임 실행
 
-- Minecraft 버전과 로더별로 인스턴스를 만들고 복제·삭제하거나 즐겨찾기에 추가할 수 있습니다. 검색과 즐겨찾기 필터를 지원합니다.
+- Minecraft 버전과 로더별로 인스턴스를 만들고 복제·삭제하거나 즐겨찾기에 추가할 수 있습니다. 검색과 즐겨찾기 필터를 지원하고, 한 인스턴스를 여러 묶음에 넣을 수 있습니다.
 - Vanilla, Fabric, Forge, NeoForge, OptiFine을 선택할 수 있습니다. 버전과 로더의 조합에 따라 설치 가능 여부가 달라집니다. 지원 형식의 사용자 지정 버전 JSON을 가져오고 호환되는 Java를 찾아 설치할 수 있습니다.
 - 독립 게임 폴더를 사용하거나, 직접 선택해 공식 Minecraft 폴더와 통합하거나, 다른 인스턴스의 지정 폴더를 공유할 수 있습니다. 기존 공식 런처의 설치 구성과 선택한 월드·설정·콘텐츠를 독립 인스턴스로 복사할 수도 있습니다.
 - 인스턴스별 Java, RAM, JVM 인수, 해상도와 전체 화면을 설정할 수 있습니다. 실행 프리셋을 만들고 편집·복제·삭제하거나 공유용 JSON으로 내보낼 수 있습니다. 저장한 설정은 이번 실행에만 쓰거나 기본값에 반영할 수 있습니다. 게임 시작 시 런처 창을 어떻게 둘지도 선택할 수 있습니다.
@@ -97,7 +111,7 @@
 ### 월드, 스크린샷, 플레이 기록
 
 - 월드 센터에서 인스턴스별 월드 이름, 아이콘, 버전, 게임 모드, 최근 플레이 날짜와 크기를 확인하고 폴더를 열 수 있습니다. 월드 센터는 읽기 전용입니다.
-- 스크린샷을 인스턴스별로 검색·날짜순 정렬하고, PNG를 미리 보거나 새 복사본으로 내보낼 수 있습니다.
+- 스크린샷 탭에서 여러 인스턴스의 PNG를 최신순으로 모아 보거나 인스턴스별로 찾아볼 수 있습니다. 원본을 바꾸지 않고 사진을 열거나 복사본을 저장할 수 있습니다.
 - 전체·인스턴스별 플레이 시간과 최근 실행 기록을 이 PC에서 확인할 수 있습니다. 플레이 시간은 게임 프로세스가 실행된 시간을 기준으로 집계합니다.
 
 ### 백업, 저장 공간, 다운로드
