@@ -7,14 +7,21 @@
   <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">Latest stable release</a> · <a href="#screenshots">Screenshots</a> · <a href="#current-features">Current features</a> · <a href="LICENSE.md">License</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## Downloads · 0.3.4
+## Downloads · 0.3.5
 
-- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALuncher-0.3.4-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALuncher-0.3.4-windows-x64.exe)
-- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALauncher-0.3.4-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
+- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALuncher-0.3.5-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALuncher-0.3.5-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALauncher-0.3.5-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
 
-[0.3.4 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.4) · [Download SHA-256 checksums](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/SHA256SUMS.txt) · [Signed update metadata](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/update.json) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
+[0.3.5 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.5) · [Download SHA-256 checksums](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/SHA256SUMS.txt) · [Signed update metadata](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/update.json) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
 
-If you use 0.3.2 or 0.3.3, see **Settings → About → Check for updates**. **If you use 0.3.1, download the new version manually from the links above.** The [0.3.2 compatibility bridge](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) remains available.
+If you use 0.3.2 through 0.3.4, see **Settings → About → Check for updates**. **If you use 0.3.1, download the new version manually from the links above.** The [0.3.2 compatibility bridge](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) remains available.
+
+### What's new in 0.3.5
+
+- **Play a favorite world:** Pin a single-player world for quick launch on supported Java Edition instances. The normal Play action remains available.
+- **Review pack and shader updates:** Check supported Modrinth installs together, then review each replacement before applying it.
+- **Clean up and reconnect:** Review official client JARs unused by registered instances, or reconnect an independent instance moved on the same disk using its previously recorded folder identity.
+- **Select several items:** Apply supported actions to selected mods, packs or shaders and save multiple screenshots to a folder. Preview and copy a diagnostic summary instead of sharing raw logs.
 
 ### What's new in 0.3.4
 

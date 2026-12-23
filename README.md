@@ -7,14 +7,21 @@
   <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#화면-둘러보기">화면 둘러보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## 다운로드 · 0.3.4
+## 다운로드 · 0.3.5
 
-- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALuncher-0.3.4-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALuncher-0.3.4-windows-x64.exe)
-- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/ALauncher-0.3.4-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
+- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALuncher-0.3.5-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALuncher-0.3.5-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALauncher-0.3.5-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
 
-[0.3.4 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.4) · [다운로드 SHA-256](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/SHA256SUMS.txt) · [서명된 업데이트 정보](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.4/update.json) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
+[0.3.5 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.5) · [다운로드 SHA-256](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/SHA256SUMS.txt) · [서명된 업데이트 정보](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/update.json) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
 
-0.3.2 또는 0.3.3을 사용한다면 **설정 → 정보 → 업데이트 확인**에서 새 버전을 확인할 수 있습니다. **0.3.1 사용자는 위 링크에서 한 번 직접 받아 교체해 주세요.** [0.3.2 호환 전환판](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2)은 그대로 남아 있습니다.
+0.3.2~0.3.4를 사용한다면 **설정 → 정보 → 업데이트 확인**에서 새 버전을 확인할 수 있습니다. **0.3.1 사용자는 위 링크에서 한 번 직접 받아 교체해 주세요.** [0.3.2 호환 전환판](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2)은 그대로 남아 있습니다.
+
+### 0.3.5에서 달라진 점
+
+- **즐겨찾는 월드로 바로 실행:** 지원되는 Java Edition 인스턴스에서 자주 가는 싱글플레이 월드를 고정합니다. 일반 플레이 버튼은 그대로입니다.
+- **팩·셰이더 업데이트:** 출처를 확인한 Modrinth 설치 항목을 한꺼번에 조회하고, 바꿀 파일은 각각 검토합니다.
+- **파일 정리와 다시 연결:** 어떤 인스턴스도 사용하지 않는 공식 클라이언트 JAR을 검토해 정리하고, 같은 디스크 안에서 옮긴 독립 인스턴스는 미리 기록한 폴더 정보로 다시 연결할 수 있습니다.
+- **여러 항목 선택:** 모드·팩·셰이더를 골라 지원 작업을 실행하고, 스크린샷 여러 장을 한 폴더에 저장합니다. 문제를 공유할 때는 원본 로그 대신 진단 요약을 미리 보고 복사할 수 있습니다.
 
 ### 0.3.4에서 달라진 점
 
