@@ -7,14 +7,28 @@
   <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">최신 정식 버전</a> · <a href="#화면-둘러보기">화면 둘러보기</a> · <a href="#현재-기능">현재 기능</a> · <a href="LICENSE.md">라이선스</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## 다운로드 · 0.3.5
+## 다운로드 · 0.3.6
 
-- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALuncher-0.3.5-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALuncher-0.3.5-windows-x64.exe)
-- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALauncher-0.3.5-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
+- **Windows x64:** [설치형](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/ALuncher-0.3.6-windows-x64-setup.exe) · [설치 없이 실행](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/ALuncher-0.3.6-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/ALauncher-0.3.6-x86_64.AppImage). 파일에 실행 권한을 준 뒤 열고, 게임 버전에 맞는 Java를 시스템에 설치하세요.
 
-[0.3.5 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.5) · [다운로드 SHA-256](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/SHA256SUMS.txt) · [서명된 업데이트 정보](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/update.json) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
+[0.3.6 변경 기록](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.6) · [다운로드 SHA-256](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/SHA256SUMS.txt) · [서명된 업데이트 정보](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/update.json) · [전체 릴리스](https://github.com/illililiiililii/Alauncher/releases)
 
-0.3.2~0.3.4를 사용한다면 **설정 → 정보 → 업데이트 확인**에서 새 버전을 확인할 수 있습니다. **0.3.1 사용자는 위 링크에서 한 번 직접 받아 교체해 주세요.** [0.3.2 호환 전환판](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2)은 그대로 남아 있습니다.
+0.3.2~0.3.5를 사용한다면 **설정 → 정보 → 업데이트 확인**에서 새 버전을 확인할 수 있습니다. **0.3.1 사용자는 위 링크에서 한 번 직접 받아 교체해 주세요.** [0.3.2 호환 전환판](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2)은 그대로 남아 있습니다.
+
+### 0.3.6에서 달라진 점
+
+- **월드 ZIP 가져오기** — Java 월드를 검토한 뒤 별도 폴더에 추가합니다. 기존 월드는 그대로 두고, 더 새 버전에서 저장한 월드를 구버전 게임에 가져오는 것은 차단합니다.
+- **월드별 데이터팩** — 로컬 ZIP이나 지원되는 Modrinth 정식 배포본을 선택한 월드에 추가합니다. 게임 안에서 활성화 여부를 확인하세요.
+- **팩과 내 모드 구분** — 개인 모드를 업데이트할 때 연결된 Modrinth 팩의 파일은 제외합니다. 출처가 불분명한 파일도 개인 모드로 간주하지 않습니다.
+- **Fabric 서버 준비** — 서버에서 쓸 수 있는 모드와 필수 의존성을 검토해 별도 로컬 서버를 만듭니다. 월드·설정·계정은 복사하지 않습니다. 약관 동의, 서버 시작, 포트 개방은 자동으로 진행하지 않습니다.
+- **멀티플레이 주소록** — 서버마다 인스턴스를 지정하세요. 지원 버전에서는 평소 실행 절차로 접속하고, 그 외에는 주소를 복사할 수 있습니다.
+- **빈 서버 자동 종료** — 지원되는 관리 서버에서 직접 켤 수 있습니다. 실제 접속자가 모두 나간 뒤 정해진 시간 동안 빈 상태가 유지되면 다시 확인하고 서버만 정상 종료합니다.
+- **조작 설정 복사** — 실행 중이지 않은 인스턴스 사이에서 지원되는 감도, 시야각, 소리, 화면 배율을 골라 복사합니다.
+- **인스턴스 바로가기** — Windows와 Linux에서 인스턴스 설정을 열어 바탕화면 바로가기를 만드세요. 실행 파일을 옮기면 바로가기를 다시 만들어 주세요.
+- **실행 준비 개선** — 게임 버전 정보를 중복 요청하지 않도록 재사용합니다. 공식 체크섬, 계정 인증, 게임 파일 검사는 유지합니다.
+
+[전체 변경 기록](docs/CHANGES-0.3.6.ko.md)
 
 ### 0.3.5에서 달라진 점
 

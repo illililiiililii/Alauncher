@@ -7,14 +7,28 @@
   <p><a href="https://github.com/illililiiililii/Alauncher/releases/latest">Latest stable release</a> · <a href="#screenshots">Screenshots</a> · <a href="#current-features">Current features</a> · <a href="LICENSE.md">License</a> · <a href="https://Alauncher.kro.kr">Alauncher.kro.kr</a></p>
 </div>
 
-## Downloads · 0.3.5
+## Downloads · 0.3.6
 
-- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALuncher-0.3.5-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALuncher-0.3.5-windows-x64.exe)
-- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/ALauncher-0.3.5-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
+- **Windows x64:** [Installer](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/ALuncher-0.3.6-windows-x64-setup.exe) · [Standalone executable](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/ALuncher-0.3.6-windows-x64.exe)
+- **Linux x86-64:** [AppImage](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/ALauncher-0.3.6-x86_64.AppImage). Make the file executable before opening it and install a system Java runtime compatible with your game version.
 
-[0.3.5 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.5) · [Download SHA-256 checksums](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/SHA256SUMS.txt) · [Signed update metadata](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.5/update.json) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
+[0.3.6 release notes](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.6) · [Download SHA-256 checksums](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/SHA256SUMS.txt) · [Signed update metadata](https://github.com/illililiiililii/Alauncher/releases/download/v0.3.6/update.json) · [All releases](https://github.com/illililiiililii/Alauncher/releases)
 
-If you use 0.3.2 through 0.3.4, see **Settings → About → Check for updates**. **If you use 0.3.1, download the new version manually from the links above.** The [0.3.2 compatibility bridge](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) remains available.
+If you use 0.3.2 through 0.3.5, see **Settings → About → Check for updates**. **If you use 0.3.1, download the new version manually from the links above.** The [0.3.2 compatibility bridge](https://github.com/illililiiililii/Alauncher/releases/tag/v0.3.2) remains available.
+
+### What's new in 0.3.6
+
+- **Import world ZIPs** — Review a Java world and add it to a separate folder. Existing saves stay intact. Imports into older game versions are blocked if the world was saved in a newer version.
+- **Add datapacks by world** — Choose a local ZIP or a supported stable Modrinth release. Check activation in the game after installation.
+- **Keep pack files separate** — Personal mod updates skip files managed by a linked Modrinth pack. Files of unknown origin are never assumed to be personal mods.
+- **Prepare a Fabric server** — Review server-compatible mods and required dependencies before creating a separate local server. Worlds, settings and accounts stay separate. You decide when to accept the EULA, start the server and open ports.
+- **Multiplayer address book** — Assign an instance to each server. Join through the usual launch process on supported versions or copy the address.
+- **Stop empty servers** — Enable this option on supported managed servers. After the last player leaves, the launcher waits for the chosen interval and checks again before stopping just the server.
+- **Copy game settings** — Select supported sensitivity, field of view, sound and GUI scale options to copy between stopped instances.
+- **Instance shortcuts** — Create desktop shortcuts from instance settings on Windows and Linux. Recreate shortcuts if you move the executable.
+- **Fewer launch requests** — Reuse verified game metadata while retaining official checksum checks, account authentication and game file verification.
+
+[Full release notes](docs/CHANGES-0.3.6.en.md)
 
 ### What's new in 0.3.5
 
